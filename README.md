@@ -4,6 +4,23 @@
 
 This repository holds public release files only. It does not include Velocity source.
 
+## About
+
+Velocity Engine is a payload for PS5s that manages and processes PlayStation saves. After it is running, a computer on the same network opens the dashboard. You browse saves on the console or USB, drop a save image, and run jobs from that page. Engine does the work on the PS5.
+
+The jobs it can take are:
+
+- **Inspect** reads a save and reports what it is, including hashes and SFO details.
+- **Validate** checks that the save is intact.
+- **Decrypt** produces a decrypted copy of a mounted save image.
+- **Encrypt** rebuilds an encrypted image from a decrypted tree.
+- **Resign** rewrites the account identity on a decrypted save.
+- **Reregion** updates region fields when the new values fit.
+
+Jobs run on copies. The original save stays as it was. Velocity has no accounts. Saves stay on the console, USB, or a folder you already control.
+
+Velocity is not affiliated with PlayStation or SIE.
+
 ## What you need
 
 - A PS5 with [elfldr](https://github.com/ps5-payload-dev/elfldr) already running. elfldr accepts payloads on port `9021`.
