@@ -2,7 +2,7 @@
 
 `velocity-engine.elf` is the PS5 payload for Velocity. Send that file to the console, then open the manager from a computer on the same network.
 
-This repository holds public release files only. It does not include Velocity source.
+This repository holds public release files. Source is open at [InertiaUX/velocity-engine-src](https://github.com/InertiaUX/velocity-engine-src).
 
 ## About
 
