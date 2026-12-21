@@ -63,9 +63,3 @@ The first send adds Velocity to the home screen if that title is not already ins
 Use the dashboard at `http://<ps5-ip>:8888`. Velocity has no accounts. Saves and jobs stay on the console.
 
 A published ELF is a build artifact. Console load is not hardware-verified until a real console run is recorded.
-
-## License
-
-The distributed `velocity-engine.elf` binaries are linked against [`ps5-payload-dev/sdk`](https://github.com/ps5-payload-dev/sdk) (GPL-3.0-or-later) and are therefore distributed under **GPL-3.0-or-later**. See [LICENSE](LICENSE).
-
-Corresponding source code for Velocity is available at [`InertiaUX/velocity-engine-src`](https://github.com/InertiaUX/velocity-engine-src) (MIT, GPLv3-compatible), and the SDK source is available at [`ps5-payload-dev/sdk`](https://github.com/ps5-payload-dev/sdk).
